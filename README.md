@@ -20,8 +20,12 @@ Requires Python 3.10 or later.
 ```bash
 git clone https://github.com/efranzin/image-palette.git
 cd image-palette
+# With pip
 python -m venv .venv && source .venv/bin/activate   # on Windows: .venv\Scripts\activate
-pip install -e ".[dev]"
+pip install -e .
+# With uv
+uv venv && source .venv/bin/activate   # on Windows: .venv\Scripts\activate
+uv pip install -e .
 ```
 
 ## Quick start
